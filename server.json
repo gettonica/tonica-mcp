@@ -2,13 +2,27 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.gettonica/tonica",
   "title": "Tonica",
-  "description": "Booking, CRM, and business management MCP server for salons, barbershops, spas, clinics, and studios.",
-  "version": "1.0.0",
+  "description": "Manage salon, barbershop, spa, and clinic bookings, clients, and team schedules on Tonica.",
+  "version": "1.0.1",
   "websiteUrl": "https://gettonica.com/en/pro",
   "repository": {
     "url": "https://github.com/gettonica/tonica-mcp",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://gettonica.com/brand/tonica-mark-black-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"],
+      "theme": "light"
+    },
+    {
+      "src": "https://gettonica.com/brand/tonica-mark-white-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"],
+      "theme": "dark"
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
